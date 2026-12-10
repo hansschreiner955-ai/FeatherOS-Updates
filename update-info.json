@@ -1,0 +1,13 @@
+{
+  "version": "0.1",
+  "release_name": "FeatherOS Extra Light (v0.1)",
+  "release_notes": "Das erste öffentliche Release. Federleicht, sicher und bereit für schwache Hardware.",
+  "min_requirements": {
+    "ram_mb": 256,
+    "cpu_mhz": 500,
+    "disk_mb": 1000,
+    "gpu_required": false
+  },
+  "download_url": "https://github.com/hansschreiner955-ai/FeatherOS-Updates/releases/download/v0.1/FeatherOS_ExtraLight_0.1.img",
+  "is_security_update": false
+}
